@@ -11,6 +11,11 @@ Shader "AetherGazer/Brahma Wujian/Reconstructed Multipass"
         _BlendTex("Face SDF / Blend", 2D) = "white" {}
         _HairMaskTex("Hair Mask", 2D) = "white" {}
         _StockingBumpMap("Stocking Normal", 2D) = "bump" {}
+        [HideInInspector] _SockProfile("Bare leg cross-sections", 2D) = "black" {}
+        [HideInInspector] _SockRemoved("Stocking pull", Range(0,1)) = 0
+        [HideInInspector] _SockCuff("Moving cuff geometry", Float) = 0
+        [HideInInspector] _SockRange("Ankle height / shaft length / heel / inverse foot length", Vector) = (0,1,0,1)
+        [HideInInspector] _SockForward("Foot direction", Vector) = (0,0,-1,0)
         _NoiseMap("Noise", 2D) = "black" {}
         _SparkleMap("Sparkle", 2D) = "black" {}
         [HideInInspector] _MainTex("Legacy Effect Main", 2D) = "white" {}

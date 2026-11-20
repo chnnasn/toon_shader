@@ -104,6 +104,7 @@ namespace BrahmaWujianStudy.Editor
             BrahmaReferenceCalibration.ApplyToScene();
             foreach (GameObject form in forms)
                 PrefabUtility.SaveAsPrefabAsset(form, Root + "/Prefabs/" + form.name + ".prefab");
+            ConfigureWardrobe(pipeline);
             CleanupUnusedGeneratedMaterials();
             AssetDatabase.SaveAssets();
             EditorSceneManager.SaveScene(scene, ScenePath);
@@ -112,6 +113,28 @@ namespace BrahmaWujianStudy.Editor
                 SceneView.lastActiveSceneView.LookAt(new Vector3(0, .95f, 0), camera.transform.rotation, 3.2f);
             Debug.Log($"Brahma Wujian study built: {ScenePath}; forms=2; renderers={pipeline.surfaces.Length}; " +
                       $"graph={graph.name}; multipass={shader.name}; key={key.name}");
+        }
+
+        [MenuItem("Tools/Studies/Brahma Wujian/Bind Wardrobe Controls")]
+        public static void BindWardrobe()
+        {
+            var scene = EditorSceneManager.GetActiveScene();
+            if (scene.path != ScenePath || Application.isPlaying)
+                throw new InvalidOperationException("Open BrahmaWujianShowcase in Edit mode.");
+            ConfigureWardrobe(UnityEngine.Object.FindAnyObjectByType<BrahmaWujianPipeline>());
+            EditorSceneManager.MarkSceneDirty(scene);
+        }
+
+        static void ConfigureWardrobe(BrahmaWujianPipeline pipeline)
+        {
+            if (!pipeline.TryGetComponent(out BrahmaWardrobe wardrobe))
+                wardrobe = pipeline.gameObject.AddComponent<BrahmaWardrobe>();
+            wardrobe.casualForm = GameObject.Find("Brahma_Wujian_102003").transform;
+            wardrobe.knitForm = GameObject.Find("Brahma_Wujian_605603").transform;
+            wardrobe.studyPipeline = AssetDatabase.LoadAssetAtPath<UniversalRenderPipelineAsset>("Assets/Settings/PC_RPAsset.asset");
+            pipeline.Rebuild();
+            EditorUtility.SetDirty(wardrobe);
+            EditorUtility.SetDirty(pipeline);
         }
 
         static GameObject CreateForm(string character, float x, Shader shader)

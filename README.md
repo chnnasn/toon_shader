@@ -32,7 +32,7 @@
 1. 使用 Unity Hub 打开仓库根目录，编辑器版本为 **6000.4.7f1**。
 2. 等待 Package Manager 解析依赖并完成资源导入。项目使用 **URP / Shader Graph 17.4.0**，色彩空间为 **Linear**。
 3. 从对应 Study 的 `Scenes` 目录打开 `*Showcase.unity`，在 Game 视图观察效果。
-4. Anke、Clukay、Daiyan、Liino 和 Linnae 提供运行时交互控件。无常与 Brahma 可通过 Inspector 调整灯光、材质和 Pass 开关。
+4. Brahma 展示场景支持鼠标拖袜、摘戴耳机和点击上衣切换造型。Anke、Clukay、Daiyan、Liino 和 Linnae 也提供运行时交互控件。无常可通过 Inspector 调整灯光、材质和 Pass 开关。
 
 当前构建场景列表启用 AnkeShowcase。其他展示场景可直接在编辑器中打开，制作独立构建时将目标场景加入 Build Profiles 的场景列表。Encore 提供着色器专题入口。
 

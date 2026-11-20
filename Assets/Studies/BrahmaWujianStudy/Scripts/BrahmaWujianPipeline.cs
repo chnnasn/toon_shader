@@ -45,6 +45,15 @@ public sealed class BrahmaWujianPipeline : MonoBehaviour
         preDepthDraws.Clear(); reflectionDraws.Clear(); outlineDraws.Clear();
         hairShadowDraws.Clear(); faceShadowDraws.Clear(); hairTransmissionDraws.Clear();
         furDraws.Clear(); heads.Clear();
+        // Saving a replacement prefab can invalidate serialized child references.
+        // Resolve the two scene instances again, including currently hidden layers.
+        if (TryGetComponent(out BrahmaWardrobe wardrobe) && wardrobe.casualForm && wardrobe.knitForm)
+        {
+            var renderers = new List<Renderer>();
+            wardrobe.casualForm.GetComponentsInChildren(true, renderers);
+            renderers.AddRange(wardrobe.knitForm.GetComponentsInChildren<Renderer>(true));
+            surfaces = renderers.ToArray();
+        }
         if (surfaces == null) return;
         foreach (Renderer renderer in surfaces)
         {

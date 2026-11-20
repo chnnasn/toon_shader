@@ -12,6 +12,7 @@ TEXTURE2D(_RampMask); SAMPLER(sampler_RampMask);
 TEXTURE2D(_BlendTex); SAMPLER(sampler_BlendTex);
 TEXTURE2D(_HairMaskTex); SAMPLER(sampler_HairMaskTex);
 TEXTURE2D(_StockingBumpMap); SAMPLER(sampler_StockingBumpMap);
+TEXTURE2D(_SockProfile); SAMPLER(sampler_SockProfile);
 TEXTURE2D(_NoiseMap); SAMPLER(sampler_NoiseMap);
 TEXTURE2D(_SparkleMap); SAMPLER(sampler_SparkleMap);
 TEXTURE2D(_EffectMask); SAMPLER(sampler_EffectMask);
@@ -19,6 +20,8 @@ TEXTURE2D(_EffectMask); SAMPLER(sampler_EffectMask);
 CBUFFER_START(UnityPerMaterial)
 float4 _BaseMap_ST;
 float4 _BaseColor;
+float4 _SockRange, _SockForward;
+float _SockRemoved, _SockCuff;
 float4 _HairAnisotropyColor;
 float4 _StockingCenterColor;
 float4 _StockingFalloffColor;
@@ -76,12 +79,33 @@ struct BrahmaVaryings
     half3 tangentWS : TEXCOORD3;
     half3 bitangentWS : TEXCOORD4;
     half fogFactor : TEXCOORD5;
+    float sourceHeight : TEXCOORD6;
     half4 color : COLOR;
 };
 
-inline void BrahmaAlphaClip(half alpha)
+inline void BrahmaAlphaClip(half alpha, BrahmaVaryings input)
 {
     if (_UseAlphaTest > 0.5) clip(alpha - _Cutoff);
+    if (_SockRemoved > 0)
+    {
+        float cuffY = _SockRange.x + _SockRange.y * (1 - .945 * saturate(_SockRemoved / .80));
+        if (_SockCuff > .5)
+            clip(input.sourceHeight - .90);
+        else
+            clip(cuffY - input.positionWS.y);
+    }
+    if (_SockRemoved > .80)
+    {
+        float alongFoot = (dot(input.positionWS, _SockForward.xyz) - _SockRange.z) * _SockRange.w;
+        clip(alongFoot - saturate((_SockRemoved - .80) / .20));
+    }
+}
+
+// Columns wrap around each cross-section; rows run from the ankle to the cuff.
+inline float3 SockSection(float u, float height)
+{
+    float2 uv = float2(u + .5/48, (saturate(height)*47 + .5)/48);
+    return SAMPLE_TEXTURE2D_LOD(_SockProfile, sampler_SockProfile, uv, 0).rgb;
 }
 
 BrahmaVaryings BrahmaVert(BrahmaAttributes input)
@@ -91,6 +115,27 @@ BrahmaVaryings BrahmaVert(BrahmaAttributes input)
     VertexNormalInputs n = GetVertexNormalInputs(input.normalOS, input.tangentOS);
     output.positionCS = p.positionCS;
     output.positionWS = p.positionWS;
+    output.sourceHeight = 0;
+    if (_SockCuff > .5)
+    {
+        float h = (p.positionWS.y - _SockRange.x) / max(.001, _SockRange.y);
+        float pull = saturate(_SockRemoved / .80);
+        // Only the original top strip and bow are drawn on this copy. The
+        // fitted shaft stays on the original leg triangles below the new cuff.
+        float cuff = 1 - .945 * pull;
+        float destH = cuff - (1 - h) * lerp(1,.48,pull);
+        output.sourceHeight = h;
+        float2 radial = p.positionWS.xz - SockSection(0, h).xy;
+        float radius = max(.00001, length(radial));
+        float angle = atan2(radial.y, radial.x) / (2 * PI);
+        float sourceRadius = SockSection(angle, h).z;
+        float3 target = SockSection(angle, destH);
+        float lip = .0015 * smoothstep(.90,.97,h);
+        float clearance = lerp(radius-sourceRadius, max(.002,radius-sourceRadius) + lip, saturate(pull*15));
+        output.positionWS.xz = target.xy + radial / radius * (target.z + clearance);
+        output.positionWS.y = _SockRange.x + destH * _SockRange.y;
+        output.positionCS = TransformWorldToHClip(output.positionWS);
+    }
     output.normalWS = n.normalWS;
     output.tangentWS = n.tangentWS;
     output.bitangentWS = n.bitangentWS;
@@ -180,7 +225,7 @@ inline half BrahmaFaceSDF(float2 uv, half3 lightDirWS)
 inline half3 BrahmaEvaluate(BrahmaVaryings input, bool forceFaceShadow)
 {
     half4 baseSample = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv) * _BaseColor;
-    BrahmaAlphaClip(baseSample.a);
+    BrahmaAlphaClip(baseSample.a, input);
     half4 propertyMask = SAMPLE_TEXTURE2D(_RampMask, sampler_RampMask, input.uv);
     // The sweater atlas stores region IDs in alpha. Its white net and knit share
     // one material, but need different normal and sheen responses.
@@ -335,7 +380,7 @@ inline half3 BrahmaEvaluate(BrahmaVaryings input, bool forceFaceShadow)
 half4 BrahmaFrag(BrahmaVaryings input) : SV_Target
 {
     half4 baseSample = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv) * _BaseColor;
-    BrahmaAlphaClip(baseSample.a);
+    BrahmaAlphaClip(baseSample.a, input);
     half alpha = baseSample.a * _StudyOpacity;
     if (_EyeHighlightMode > .5)
         alpha *= SAMPLE_TEXTURE2D(_EffectMask, sampler_EffectMask, input.uv).r;
@@ -360,7 +405,7 @@ half4 BrahmaFrag(BrahmaVaryings input) : SV_Target
 half4 BrahmaOutlineFrag(BrahmaVaryings input) : SV_Target
 {
     half4 baseSample = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv);
-    BrahmaAlphaClip(baseSample.a);
+    BrahmaAlphaClip(baseSample.a, input);
     clip(_OutlineIntensity - .01);
     return half4(lerp(_StudyEdgeTint.rgb, baseSample.rgb * .25h, .5h), baseSample.a);
 }
@@ -392,7 +437,7 @@ half4 BrahmaFaceShadowFrag(BrahmaVaryings input) : SV_Target
 half4 BrahmaDepthFrag(BrahmaVaryings input) : SV_Target
 {
     half alpha = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv).a * _BaseColor.a;
-    BrahmaAlphaClip(alpha);
+    BrahmaAlphaClip(alpha, input);
     return 0;
 }
 
@@ -406,7 +451,7 @@ half4 BrahmaHairTransmissionFrag(BrahmaVaryings input) : SV_Target
 {
     clip(_UseHairTranE - 0.5);
     half4 baseSample = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv) * _BaseColor;
-    BrahmaAlphaClip(baseSample.a);
+    BrahmaAlphaClip(baseSample.a, input);
     half mask = SAMPLE_TEXTURE2D(_HairMaskTex, sampler_HairMaskTex, input.uv).g;
     half fresnel = pow(1 - saturate(dot(normalize(input.normalWS), SafeNormalize(GetWorldSpaceViewDir(input.positionWS)))), 3);
     return half4(baseSample.rgb, mask * fresnel * _HairTranEAlpha);
@@ -415,7 +460,7 @@ half4 BrahmaHairTransmissionFrag(BrahmaVaryings input) : SV_Target
 half4 BrahmaReflectionFrag(BrahmaVaryings input) : SV_Target
 {
     half4 baseSample = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv) * _BaseColor;
-    BrahmaAlphaClip(baseSample.a);
+    BrahmaAlphaClip(baseSample.a, input);
     half3 reflected = BrahmaEvaluate(input, false);
     reflected = lerp(reflected, reflected * _ReflectionTint.rgb, saturate(_ReflectionStrength));
     return half4(reflected, 1);
