@@ -1,0 +1,1534 @@
+{
+  "source": "侦探2.0.pmx",
+  "vertices": 70692,
+  "triangles": 98274,
+  "bones": 481,
+  "blendShapes": 64,
+  "pmxMorphs": 65,
+  "uvChannels": 4,
+  "unweightedVertices": 0,
+  "materials": [
+    {
+      "name": "脸",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 0,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": 1,
+      "comment": "",
+      "vertex_count": 5430,
+      "slot": 0,
+      "unityName": "Munin_00_脸",
+      "baseTexture": "脸.png"
+    },
+    {
+      "name": "眉毛",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 0,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 5364,
+      "slot": 1,
+      "unityName": "Munin_01_眉毛",
+      "baseTexture": "脸.png"
+    },
+    {
+      "name": "牙齿",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 0,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 456,
+      "slot": 2,
+      "unityName": "Munin_02_牙齿",
+      "baseTexture": "脸.png"
+    },
+    {
+      "name": "舌头",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 0,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 564,
+      "slot": 3,
+      "unityName": "Munin_03_舌头",
+      "baseTexture": "脸.png"
+    },
+    {
+      "name": "口腔",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 0,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 216,
+      "slot": 4,
+      "unityName": "Munin_04_口腔",
+      "baseTexture": "脸.png"
+    },
+    {
+      "name": "眼白",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 0,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 462,
+      "slot": 5,
+      "unityName": "Munin_05_眼白",
+      "baseTexture": "脸.png"
+    },
+    {
+      "name": "眼睛",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 2,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 384,
+      "slot": 6,
+      "unityName": "Munin_06_眼睛",
+      "baseTexture": "眉毛.png"
+    },
+    {
+      "name": "眼睛1",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 3,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 960,
+      "slot": 7,
+      "unityName": "Munin_07_眼睛1",
+      "baseTexture": "表情1.png"
+    },
+    {
+      "name": "眼睛2",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 4,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 960,
+      "slot": 8,
+      "unityName": "Munin_08_眼睛2",
+      "baseTexture": "眼睛.png"
+    },
+    {
+      "name": "眼睛3",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 5,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 288,
+      "slot": 9,
+      "unityName": "Munin_09_眼睛3",
+      "baseTexture": "眼睛1.png"
+    },
+    {
+      "name": "眼睛4",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 6,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 288,
+      "slot": 10,
+      "unityName": "Munin_10_眼睛4",
+      "baseTexture": "眼睛2.png"
+    },
+    {
+      "name": "眼睛5",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 2,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": -1,
+      "comment": "",
+      "vertex_count": 246,
+      "slot": 11,
+      "unityName": "Munin_11_眼睛5",
+      "baseTexture": "眉毛.png"
+    },
+    {
+      "name": "皮肤",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 7,
+      "sphere_texture": -1,
+      "sphere_texture_mode": 0,
+      "is_shared_toon_texture": false,
+      "toon_texture": 1,
+      "comment": "",
+      "vertex_count": 28371,
+      "slot": 12,
+      "unityName": "Munin_12_皮肤",
+      "baseTexture": "皮肤.png"
+    },
+    {
+      "name": "衣服",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 8,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 36456,
+      "slot": 13,
+      "unityName": "Munin_13_衣服",
+      "baseTexture": "衣服.png"
+    },
+    {
+      "name": "衣饰",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 8,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 10092,
+      "slot": 14,
+      "unityName": "Munin_14_衣饰",
+      "baseTexture": "衣服.png"
+    },
+    {
+      "name": "披肩",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 8,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 7260,
+      "slot": 15,
+      "unityName": "Munin_15_披肩",
+      "baseTexture": "衣服.png"
+    },
+    {
+      "name": "披风",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 8,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 7662,
+      "slot": 16,
+      "unityName": "Munin_16_披风",
+      "baseTexture": "衣服.png"
+    },
+    {
+      "name": "衣饰2",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 18078,
+      "slot": 17,
+      "unityName": "Munin_17_衣饰2",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "衣服1",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 192,
+      "slot": 18,
+      "unityName": "Munin_18_衣服1",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "鞋子",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 9624,
+      "slot": 19,
+      "unityName": "Munin_19_鞋子",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "鞋子饰",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 972,
+      "slot": 20,
+      "unityName": "Munin_20_鞋子饰",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "手套",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 12465,
+      "slot": 21,
+      "unityName": "Munin_21_手套",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "手套饰",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 6954,
+      "slot": 22,
+      "unityName": "Munin_22_手套饰",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "背饰",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 8964,
+      "slot": 23,
+      "unityName": "Munin_23_背饰",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "耳环",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 636,
+      "slot": 24,
+      "unityName": "Munin_24_耳环",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "发带",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 12,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 1908,
+      "slot": 25,
+      "unityName": "Munin_25_发带",
+      "baseTexture": "衣饰.png"
+    },
+    {
+      "name": "衣带",
+      "name_e": "",
+      "diffuse": [
+        0.6431372761726379,
+        0.0,
+        0.6431372761726379,
+        0.800000011920929
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": -1,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 2142,
+      "slot": 26,
+      "unityName": "Munin_26_衣带",
+      "baseTexture": null
+    },
+    {
+      "name": "袜子",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 13,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 8373,
+      "slot": 27,
+      "unityName": "Munin_27_袜子",
+      "baseTexture": "丝袜.png"
+    },
+    {
+      "name": "前发",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 14,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 11415,
+      "slot": 28,
+      "unityName": "Munin_28_前发",
+      "baseTexture": "头发.png"
+    },
+    {
+      "name": "头发",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 14,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 85455,
+      "slot": 29,
+      "unityName": "Munin_29_头发",
+      "baseTexture": "头发.png"
+    },
+    {
+      "name": "前发1",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edge_size": 0.0,
+      "texture": 14,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 13668,
+      "slot": 30,
+      "unityName": "Munin_30_前发1",
+      "baseTexture": "头发.png"
+    },
+    {
+      "name": "帽子",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 15,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 6522,
+      "slot": 31,
+      "unityName": "Munin_31_帽子",
+      "baseTexture": "帽子.png"
+    },
+    {
+      "name": "帽子饰",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": true,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 15,
+      "sphere_texture": 11,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 1518,
+      "slot": 32,
+      "unityName": "Munin_32_帽子饰",
+      "baseTexture": "帽子.png"
+    },
+    {
+      "name": "帽子羽",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 15,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 261,
+      "slot": 33,
+      "unityName": "Munin_33_帽子羽",
+      "baseTexture": "帽子.png"
+    },
+    {
+      "name": "表情",
+      "name_e": "",
+      "diffuse": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "specular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shininess": 11.899080276489258,
+      "ambient": [
+        0.7529411911964417,
+        0.7529411911964417,
+        0.7529411911964417
+      ],
+      "is_double_sided": true,
+      "enabled_drop_shadow": true,
+      "enabled_self_shadow_map": true,
+      "enabled_self_shadow": true,
+      "enabled_toon_edge": false,
+      "edge_color": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "edge_size": 0.6000000238418579,
+      "texture": 3,
+      "sphere_texture": 9,
+      "sphere_texture_mode": 2,
+      "is_shared_toon_texture": false,
+      "toon_texture": 10,
+      "comment": "",
+      "vertex_count": 216,
+      "slot": 34,
+      "unityName": "Munin_34_表情",
+      "baseTexture": "表情1.png"
+    }
+  ],
+  "bounds": [
+    [
+      -0.6272639036178589,
+      -0.6778857707977295,
+      -0.0013808992225676775
+    ],
+    [
+      0.627735435962677,
+      0.16937720775604248,
+      1.7581120729446411
+    ]
+  ],
+  "morphTypes": {
+    "VertexMorph": 61,
+    "GroupMorph": 3,
+    "MaterialMorph": 1
+  }
+}
